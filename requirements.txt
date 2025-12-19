@@ -1,0 +1,4 @@
+transformers>=4.47.0
+accelerate
+keybert
+tqdm
